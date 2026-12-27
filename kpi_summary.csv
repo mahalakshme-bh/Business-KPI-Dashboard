@@ -1,0 +1,2 @@
+total_customers,churned_customers,churn_rate_pct,retention_rate_pct,monthly_revenue_lost,avg_tenure_months
+4,2,50.0,50.0,99.98,19.5
